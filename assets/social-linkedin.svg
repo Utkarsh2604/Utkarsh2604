@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52" role="img" aria-label="LinkedIn">
+<rect x=".5" y=".5" width="51" height="51" rx="11" fill="#0B0B0C" stroke="#26262A"/>
+<path d="M8 13V8h5M44 39v5h-5" fill="none" stroke="#B4FF39" stroke-opacity=".6" stroke-width="1.5"/>
+<g transform="translate(15 15) scale(.9166)"><rect x="0" y="0" width="24" height="24" rx="3" fill="#B4FF39"/><g fill="#0B0B0C"><circle cx="6.2" cy="6.4" r="1.9"/><rect x="4.5" y="9.4" width="3.4" height="9.8"/><path d="M10.2 9.4h3.2v1.4c.5-.9 1.7-1.7 3.4-1.7 3 0 3.6 2 3.6 4.6v5.5h-3.4v-4.9c0-1.2 0-2.6-1.6-2.6s-1.8 1.2-1.8 2.5v5h-3.4z"/></g></g>
+</svg>
