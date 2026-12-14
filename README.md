@@ -45,10 +45,12 @@
 
 <img src="assets/label-stats.svg" width="100%" alt="04 / Signal strength" />
 
+<!-- Stats cards disabled (public github-readme-stats instance errors)
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Utkarsh2604&show_icons=true&bg_color=0B0B0C&title_color=B4FF39&text_color=EDEDED&icon_color=B4FF39&border_color=26262A&ring_color=B4FF39&border_radius=10" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Utkarsh2604&layout=compact&langs_count=8&bg_color=0B0B0C&title_color=B4FF39&text_color=EDEDED&border_color=26262A&border_radius=10" alt="Top languages" />
 </p>
+-->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Utkarsh2604/Utkarsh2604/output/snake-signal.svg" width="100%" alt="Contribution snake" />
